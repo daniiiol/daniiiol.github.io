@@ -197,9 +197,14 @@ name = "Blog"
 weight = 1
 url = "posts/"
 
+[[languages.en.menu.main]]
+name = "Talks"
+weight = 3
+url = "talks/"
+
 #[[languages.en.menu.main]]
 #name = "Projects"
-#weight = 3
+#weight = 4
 #url = "projects/"
 
 #[languages.de-ch]
