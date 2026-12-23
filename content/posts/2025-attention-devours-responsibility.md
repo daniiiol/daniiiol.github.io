@@ -153,7 +153,7 @@ One idea might be to dissolve the opposition and to think of technology and huma
 
 Hunger, water scarcity, lack of education and lack of healthcare do not persist because they are technically unsolvable. They persist because we favor the glittering, fast and measurable kind of progress over the quiet, fundamental kind. Technology and humanity need not be a zero-sum game. It is up to us whether technology becomes a tool of humankind or remains a shimmering mirage while real oases within reach are ignored.
 
-## Epilogue, freely after Zarathustra
+## Epilogue, freely after Nietzsche's Zarathustra
 
 > Once upon a time, man was hungry and gazed up to the heavens, pleading for bread. So he built machines and hoped that the machines would rain bread upon him from the sky. But the machines spewed forth numbers and blinking lights, and over them man forgot his hunger.
 >
