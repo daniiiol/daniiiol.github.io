@@ -4,7 +4,7 @@ title = "Attention devours responsibility. AI rush and silent crises"
 date = "2025-12-23"
 description = "Hunger, water, education, health: much of this could be solved. Yet money and attention flow mainly into AI. What does that say about us?"
 images = [
-    "/images/posts/2025_conference_ap_portal_social.png"
+    "/images/posts/2025_attention-devours-responsibility_social.png"
 ]
 tags = [
     "AI",
